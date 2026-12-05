@@ -21,4 +21,4 @@ Dark-themed responsive coffee shop landing page made using HTML/CSS, built from 
 -  Product shadow and hover interactions
 
 ## Feedbacks are always welcome!
- https://somnathkumar0.github.io/Alpine-Coffee-Landing-Page/
+ https://somnathkumar54.github.io/Alpine-Coffee-Landing-Page/
